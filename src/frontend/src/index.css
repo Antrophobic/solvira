@@ -1,0 +1,137 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --font-display: "Lora";
+    --font-body: "Figtree";
+    --font-mono: "JetBrains Mono";
+    --radius: 0.625rem;
+
+    --background: 0.97 0.012 75;
+    --foreground: 0.18 0.025 40;
+    --card: 0.99 0.008 75;
+    --card-foreground: 0.18 0.025 40;
+    --popover: 0.99 0.008 75;
+    --popover-foreground: 0.18 0.025 40;
+
+    --primary: 0.38 0.16 155;
+    --primary-foreground: 0.97 0.008 155;
+
+    --secondary: 0.48 0.14 30;
+    --secondary-foreground: 0.97 0.008 30;
+    --muted: 0.92 0.015 160;
+    --muted-foreground: 0.45 0.02 155;
+
+    --accent: 0.55 0.12 160;
+    --accent-foreground: 0.18 0.025 155;
+
+    --destructive: 0.55 0.22 25;
+    --destructive-foreground: 0.97 0.008 25;
+
+    --border: 0.88 0.02 75;
+    --input: 0.88 0.02 75;
+    --ring: 0.38 0.16 155;
+
+    --chart-1: 0.38 0.16 155;
+    --chart-2: 0.48 0.14 30;
+    --chart-3: 0.55 0.12 160;
+    --chart-4: 0.65 0.18 85;
+    --chart-5: 0.72 0.15 50;
+
+    --sidebar: 0.97 0.008 75;
+    --sidebar-foreground: 0.18 0.025 40;
+    --sidebar-primary: 0.38 0.16 155;
+    --sidebar-primary-foreground: 0.97 0.008 155;
+    --sidebar-accent: 0.55 0.12 160;
+    --sidebar-accent-foreground: 0.18 0.025 155;
+    --sidebar-border: 0.88 0.02 75;
+    --sidebar-ring: 0.38 0.16 155;
+  }
+
+  .dark {
+    --background: 0.13 0.018 155;
+    --foreground: 0.92 0.01 150;
+    --card: 0.17 0.02 155;
+    --card-foreground: 0.92 0.01 150;
+    --popover: 0.2 0.022 155;
+    --popover-foreground: 0.92 0.01 150;
+
+    --primary: 0.68 0.19 155;
+    --primary-foreground: 0.13 0.018 155;
+
+    --secondary: 0.52 0.16 30;
+    --secondary-foreground: 0.88 0.01 30;
+    --muted: 0.21 0.022 155;
+    --muted-foreground: 0.55 0.015 155;
+
+    --accent: 0.62 0.14 160;
+    --accent-foreground: 0.92 0.01 160;
+
+    --destructive: 0.55 0.22 25;
+    --destructive-foreground: 0.92 0.01 25;
+
+    --border: 0.26 0.02 155;
+    --input: 0.26 0.02 155;
+    --ring: 0.68 0.19 155;
+
+    --chart-1: 0.68 0.19 155;
+    --chart-2: 0.52 0.16 30;
+    --chart-3: 0.62 0.14 160;
+    --chart-4: 0.72 0.17 85;
+    --chart-5: 0.75 0.16 50;
+
+    --sidebar: 0.17 0.02 155;
+    --sidebar-foreground: 0.92 0.01 150;
+    --sidebar-primary: 0.68 0.19 155;
+    --sidebar-primary-foreground: 0.13 0.018 155;
+    --sidebar-accent: 0.62 0.14 160;
+    --sidebar-accent-foreground: 0.92 0.01 160;
+    --sidebar-border: 0.26 0.02 155;
+    --sidebar-ring: 0.68 0.19 155;
+  }
+
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground font-body antialiased;
+  }
+}
+
+@layer utilities {
+  .transition-smooth {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .text-hero {
+    @apply text-5xl md:text-7xl font-bold tracking-tight;
+  }
+
+  .text-section-heading {
+    @apply text-3xl md:text-5xl font-bold tracking-tight;
+  }
+
+  .text-label {
+    @apply text-sm font-semibold tracking-widest uppercase;
+  }
+}
+
+@font-face {
+  font-family: "Lora";
+  src: url("/assets/fonts/Lora.woff2") format("woff2");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Figtree";
+  src: url("/assets/fonts/Figtree.woff2") format("woff2");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "JetBrains Mono";
+  src: url("/assets/fonts/JetBrainsMono.woff2") format("woff2");
+  font-display: swap;
+}

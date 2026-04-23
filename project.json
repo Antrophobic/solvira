@@ -1,0 +1,22 @@
+{
+  "overview": "SOLVIRA is a sustainable textile recycling business website. It features a hero section with mission statement, a comprehensive about section detailing the textile waste problem and circular recycling process, a five-category product shop (Mops, Soft Toys, Wall Hangings, Quilts, Tents), and a fully functional shopping cart with add-to-cart, quantity management, and checkout summary — all in a rich sustainability-themed design.",
+  "features": [
+    "Hero section with SOLVIRA's sustainability mission and CTA",
+    "About section with textile waste problem, 8-step process, partnership model, and impact stats",
+    "Shop with 5 product categories and price ranges in ₹",
+    "Shopping cart with add, remove, quantity controls, and total summary",
+    "Sticky navigation with Home, About, Store links",
+    "Mobile-responsive design with eco-friendly branding"
+  ],
+  "category": "business",
+  "tags": [
+    "sustainability",
+    "textile",
+    "recycling",
+    "ecommerce",
+    "shopping-cart",
+    "eco-friendly",
+    "india"
+  ],
+  "last_updated": "2026-04-23T06:31:47.411Z"
+}
